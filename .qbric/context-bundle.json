@@ -1,0 +1,13 @@
+{
+  "version" : 1,
+  "generated_at" : "2026-05-12T07:50:47.094789700Z",
+  "total_files" : 1,
+  "total_bytes" : 1898,
+  "files" : [ {
+    "path" : "pom.xml",
+    "size_bytes" : 1898,
+    "sha1" : "5ad0a58854c760bf50a074ee53832b4faff5d503",
+    "content" : "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0\n             http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n    \n    <groupId>todoapp</groupId>\n    <artifactId>tests</artifactId>\n    <version>1.0-SNAPSHOT</version>\n    <packaging>jar</packaging>\n\n    <properties>\n        <maven.compiler.source>17</maven.compiler.source>\n        <maven.compiler.target>17</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n        <cucumber.version>7.15.0</cucumber.version>\n    </properties>\n\n    <dependencies>\n<dependency>\n    <groupId>io.cucumber</groupId>\n    <artifactId>cucumber-java</artifactId>\n    <version>${cucumber.version}</version>\n    <scope>test</scope>\n</dependency>\n<dependency>\n    <groupId>io.cucumber</groupId>\n    <artifactId>cucumber-junit</artifactId>\n    <version>${cucumber.version}</version>\n    <scope>test</scope>\n</dependency>\n<dependency>\n    <groupId>junit</groupId>\n    <artifactId>junit</artifactId>\n    <version>4.13.2</version>\n    <scope>test</scope>\n</dependency>\n<dependency>\n    <groupId>com.microsoft.playwright</groupId>\n    <artifactId>playwright</artifactId>\n    <version>1.44.0</version>\n    <scope>test</scope>\n</dependency>\n    </dependencies>\n\n    <build>\n        <plugins>\n            <plugin>\n                <groupId>org.apache.maven.plugins</groupId>\n                <artifactId>maven-surefire-plugin</artifactId>\n                <version>3.2.5</version>\n                <configuration>\n                    <includes>\n                        <include>**/*Runner.java</include>\n                    </includes>\n                </configuration>\n            </plugin>\n        </plugins>\n    </build>\n</project>\n",
+    "truncated" : false
+  } ]
+}
